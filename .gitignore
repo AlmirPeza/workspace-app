@@ -1,0 +1,18 @@
+# Ignore XAMPP / local files
+.DS_Store
+Thumbs.db
+*.log
+*.sql
+uploads/
+node_modules/
+vendor/
+
+# Ignore sensitive files
+.phpinfo.php
+config.php
+db.php.bak
+*.env
+
+# Ignore IDE files
+.vscode/
+.idea/

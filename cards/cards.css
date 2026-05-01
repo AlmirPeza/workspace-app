@@ -1,0 +1,111 @@
+/* styles for the Card Template pages */
+
+/* Define global CSS variables for card width and spacing */
+:root {
+    --card-width: 300px;      /* Base width for each card */
+    --card-spacing: 20px;     /* Gap between cards */
+}
+
+/* Base styles for the entire page */
+body {
+    background-color: #f8f9fa; /* Light gray background behind cards */
+    font-family: Arial, sans-serif; /* Default font for card pages */
+    margin: 0;                   /* Remove default body margin */
+}
+
+/* Header bar containing workspace title and controls */
+.workspace-header {
+    display: flex;               /* Lay out child items horizontally */
+    justify-content: space-between; /* Space out title and logout button */
+    align-items: center;         /* Vertically center items */
+    padding: 15px 20px;          /* Inner spacing around header */
+    background: white;           /* White background behind header */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Subtle shadow below header */
+}
+
+/* The workspace title/link in the header */
+.workspace-title {
+    font-size: 1.5rem;           /* Large, prominent text */
+    font-weight: bold;           /* Bold text for emphasis */
+    text-decoration: none;       /* Remove underline from link */
+    color: black;                /* Black text for readability */
+    cursor: pointer;             /* Pointer to indicate clickable */
+}
+
+/* Editable title input field in the header */
+.editable-title {
+    border: none;                /* Remove default input border */
+    font-size: 1.5rem;           /* Match workspace-title size */
+    font-weight: bold;           /* Bold text to match link */
+    padding: 5px 10px;           /* Inner padding for comfort */
+    text-align: center;          /* Center the text */
+    width: 50%;                  /* Half the header width */
+}
+
+/* Focus state for the editable title */
+.editable-title:focus {
+    outline: none;               /* Remove default focus outline */
+    border-bottom: 2px solid #007bff; /* Blue underline to show focus */
+}
+
+/* Container for the static “To Do/Doing/Done” and dynamic cards */
+.cards-container,
+.dynamic-cards {
+    display: grid;                              /* Use grid layout */
+    grid-template-columns: repeat(4, 1fr);      /* Four equal columns */
+    gap: var(--card-spacing);                   /* Space between grid items */
+    padding: 20px;                              /* Padding around grid */
+}
+
+/* Base styling for each card “box” */
+.card-wrapper {
+    background: white;                          /* White card background */
+    border-radius: 8px;                         /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);       /* Subtle drop-shadow */
+    padding: 15px;                              /* Inner padding inside card */
+    min-height: 300px;                          /* Minimum card height */
+    transition: transform 0.2s ease;            /* Smooth hover lift */
+}
+
+/* Hover effect to slightly “lift” the card */
+.card-wrapper:hover {
+    transform: translateY(-3px);                /* Move card up on hover */
+}
+
+/* Header section inside each card */
+.card-header {
+    font-weight: bold;                          /* Bold title text */
+    margin-bottom: 15px;                        /* Spacing below header */
+    padding-bottom: 10px;                       /* Inner padding at bottom */
+    border-bottom: 2px solid #eee;              /* Light divider line */
+}
+
+/* Textarea where tasks/details are entered */
+.task-input {
+    width: 100%;                                /* Full width of card */
+    min-height: 100px;                          /* Minimum height */
+    border: 1px solid #ddd;                     /* Light gray border */
+    border-radius: 4px;                         /* Slightly rounded corners */
+    padding: 10px;                              /* Inner padding */
+    margin-bottom: 15px;                        /* Spacing below textarea */
+    resize: vertical;                           /* Allow vertical resize */
+}
+
+/* Container for action buttons/dropdowns at bottom of card */
+.card-actions {
+    display: flex;                              /* Horizontal layout */
+    gap: 10px;                                  /* Space between items */
+    margin-top: 15px;                           /* Spacing above actions */
+}
+
+/* Layout for the special “control” card (add/save buttons) */
+.control-card {
+    display: flex;                              /* Horizontal column layout */
+    flex-direction: column;                     /* Stack buttons vertically */
+    gap: 15px;                                  /* Space between buttons */
+}
+
+/* Generic page-wide alert styling (e.g. for errors) */
+.alert {
+    margin: 20px;                               /* Spacing around alerts */
+}

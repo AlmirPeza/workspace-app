@@ -1,0 +1,97 @@
+/* table.css – Styles for the Table Template (table.php) */
+
+/* 1. Base page styling – applies to the entire document */
+body {
+    font-family: 'Poppins', sans-serif;  /* Use Poppins throughout for consistency */
+    background: #f8f9fa;                  /* Light gray background behind content */
+    margin: 0;                            /* Remove default browser margin */
+  }
+  
+  /* 2. Navbar/Header styling – the top workspace header bar */
+  .workspace-header {
+    background: white;                                        /* White background for navbar */
+    padding: 15px 20px;                                       /* Vertical and horizontal padding */
+    display: flex;                                            /* Layout children with flexbox */
+    justify-content: space-between;                           /* Space between title and controls */
+    align-items: center;                                      /* Vertically center items */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);                     /* Subtle drop shadow under navbar */
+  }
+  
+  /* 3. Workspace title inside the navbar (clickable link) */
+  .workspace-title {
+    font-size: 1.5rem;        /* Large, readable text */
+    font-weight: bold;        /* Emphasize the title */
+    text-decoration: none;    /* Remove default underline */
+    color: black;             /* Black text color */
+  }
+  
+  /* 4. Input for editing the workspace title in the navbar */
+  .title-input {
+    width: 300px;             /* Fixed width for title field */
+    font-size: 1.5rem;        /* Match workspace-title sizing */
+    font-weight: bold;        /* Bold text for prominence */
+    border: none;             /* No default border */
+    text-align: center;       /* Center the text horizontally */
+  }
+  
+  /* 5. Focus state for the title-input – visual cue */
+  .title-input:focus {
+    outline: none;            /* Remove default focus outline */
+    border-bottom: 2px solid #007bff;  /* Blue underline on focus */
+  }
+  
+  /* 6. Textarea styling for task descriptions */
+  .task-textarea {
+    width: 100%;              /* Fill parent width */
+    height: 120px;            /* Fixed height for consistency */
+    resize: vertical;         /* Allow user to resize vertically only */
+    border: 1px solid #dee2e6;/* Light gray border */
+    border-radius: 4px;       /* Rounded corners */
+    padding: 6px;             /* Inner padding for text comfort */
+  }
+  
+  /* 7. Focus state for task-textarea – highlight border */
+  .task-textarea:focus {
+    border-color: #007bff;    /* Blue border on focus */
+    outline: none;            /* Remove default outline */
+  }
+  
+  /* 8. Styling for buttons inside the control card panel */
+  .control-card .btn {
+    width: 100%;              /* Buttons span full width of container */
+    margin-bottom: 10px;      /* Spacing between stacked buttons */
+  }
+  
+  /* 9. Toast notification container positioning */
+  .toast-container {
+    position: fixed;          /* Fixed relative to viewport */
+    top: 20px;                /* 20px from top */
+    right: 20px;              /* 20px from right */
+    z-index: 1055;            /* Above most other elements */
+  }
+  
+  /* 10. Base style for dynamically added custom rows */
+  .custom-row {
+    border: 1px solid #dee2e6;           /* Light gray border */
+    border-radius: 5px;                  /* Rounded corners */
+    padding: 10px;                       /* Inner padding */
+    margin-bottom: 15px;                 /* Space below each row */
+    background: white;                   /* White background for contrast */
+  }
+  
+  /* 11. Highlight pinned custom rows with a yellow border */
+  .custom-row.pinned {
+    border: 2px solid #ffc107 !important; /* Bold yellow border */
+  }
+  
+  /* 12. Styling for each attached-file box under a task */
+  .attachment-box {
+    border: 1px solid #ccc;           /* Light border around the filename */
+    border-radius: 4px;               /* Rounded corners */
+    padding: 4px 8px;                 /* Small padding for text */
+    margin-top: 4px;                  /* Space above each attachment box */
+    background: #f1f1f1;              /* Very light gray background */
+    font-size: 0.85rem;               /* Slightly smaller text */
+    display: inline-block;            /* Sit next to other attachments */
+  }
+  
